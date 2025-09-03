@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Home</title>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const facts = [
+        'Elephants are the largest land animals on Earth.',
+        'A group of flamingos is called a flamboyance.',
+        'Dolphins have names for each other and can call out for individuals.',
+        'Honeybees can recognize human faces.',
+        'Octopuses have three hearts and blue blood.'
+      ];
+      const fact = facts[Math.floor(Math.random() * facts.length)];
+      document.getElementById('fact').textContent = fact;
+    });
+  </script>
+</head>
+<body>
+  <h1>Welcome Home</h1>
+  <p id="fact"></p>
+  <p><a href="login.html">Log out</a></p>
+</body>
+</html>
